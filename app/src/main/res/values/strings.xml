@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">ROBOLIG CONTROL</string>
+    <string name="app_version">v1.0.0-TEKNOFEST</string>
+
+    <!-- Navigation -->
+    <string name="nav_vehicle">VEHICLE</string>
+    <string name="nav_arm">ARM+PTZ</string>
+    <string name="nav_settings">SYSTEM</string>
+
+    <!-- Vehicle Control -->
+    <string name="vehicle_title">TACTICAL VEHICLE CONTROL</string>
+    <string name="vehicle_movement">MOVEMENT</string>
+    <string name="vehicle_steering">STEERING</string>
+    <string name="vehicle_throttle">THROTTLE</string>
+    <string name="vehicle_emergency_stop">EMERGENCY STOP</string>
+    <string name="vehicle_speed">SPEED</string>
+
+    <!-- Arm Control -->
+    <string name="arm_title">ROBOTIC ARM CONTROL</string>
+    <string name="arm_ptz">PTZ CAMERA</string>
+    <string name="arm_servo">SERVO</string>
+    <string name="arm_gripper">GRIPPER</string>
+    <string name="arm_wrist">WRIST</string>
+    <string name="arm_precision">PRECISION</string>
+    <string name="arm_preset_1">HOME</string>
+    <string name="arm_preset_2">PICK</string>
+    <string name="arm_preset_3">PLACE</string>
+    <string name="arm_lock">LOCK</string>
+
+    <!-- Telemetry -->
+    <string name="telemetry_battery">BATT</string>
+    <string name="telemetry_signal">SIG</string>
+    <string name="telemetry_latency">LAT</string>
+    <string name="telemetry_temp">TEMP</string>
+    <string name="telemetry_fps">FPS</string>
+    <string name="telemetry_bitrate">BITRATE</string>
+    <string name="telemetry_packet_loss">LOSS</string>
+
+    <!-- Connection Status -->
+    <string name="status_connected">CONNECTED</string>
+    <string name="status_connecting">CONNECTING…</string>
+    <string name="status_disconnected">OFFLINE</string>
+    <string name="status_error">ERROR</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_control">Robot Control</string>
+    <string name="notif_channel_video">Video Stream</string>
+    <string name="notif_control_active">Robot Control Active</string>
+    <string name="notif_video_active">Video Stream Active</string>
+
+    <!-- Settings -->
+    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_usb">USB Connection</string>
+    <string name="settings_video">Video Stream</string>
+    <string name="settings_telemetry">Telemetry</string>
+    <string name="settings_safety">Safety Systems</string>
+
+    <!-- Warnings -->
+    <string name="warn_low_battery">LOW BATTERY</string>
+    <string name="warn_high_temp">HIGH TEMP</string>
+    <string name="warn_signal_weak">WEAK SIGNAL</string>
+    <string name="warn_packet_loss">PACKET LOSS</string>
+    <string name="warn_emergency_active">EMERGENCY STOP ACTIVE</string>
+</resources>

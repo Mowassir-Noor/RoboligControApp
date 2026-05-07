@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.robolig.control.app-debug-70:/xml_backup_rules.xml.flat",
+        "source": "com.robolig.control.app-main-72:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.robolig.control.app-debug-70:/xml_usb_device_filter.xml.flat",
+        "source": "com.robolig.control.app-main-72:/xml/usb_device_filter.xml"
+    },
+    {
+        "merged": "com.robolig.control.app-debug-70:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.robolig.control.app-main-72:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.robolig.control.app-debug-70:/xml_data_extraction_rules.xml.flat",
+        "source": "com.robolig.control.app-main-72:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.robolig.control.app-debug-70:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.robolig.control.app-main-72:/mipmap-anydpi/ic_launcher.xml"
+    }
+]

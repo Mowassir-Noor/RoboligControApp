@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.robolig.control.app-mergeDebugResources-68:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "/home/mainframe/.gradle/caches/8.13/transforms/c49d2861dc6bc104bb5552e84df29ba0/transformed/work-runtime-2.9.0/res/values-v23/values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}

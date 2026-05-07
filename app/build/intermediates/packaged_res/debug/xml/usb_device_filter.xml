@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deneyap Mini v2 USB VID/PID -->
+    <usb-device vendor-id="0x2341" product-id="0x0043" />
+    <usb-device vendor-id="0x2341" product-id="0x0001" />
+    <!-- Generic CDC ACM devices -->
+    <usb-device vendor-id="0x2341" />
+    <usb-device vendor-id="0x1A86" />
+    <usb-device vendor-id="0x10C4" />
+    <usb-device vendor-id="0x067B" />
+    <usb-device vendor-id="0x0403" />
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Tactical Theme -->
+    <color name="background_dark">#FF0A0A0F</color>
+    <color name="background_panel">#FF14141A</color>
+    <color name="background_card">#FF1E1E26</color>
+    <color name="background_glass">#CC1A1A24</color>
+
+    <!-- Primary Colors -->
+    <color name="primary_cyan">#FF00D4FF</color>
+    <color name="primary_blue">#FF0080FF</color>
+    <color name="primary_green">#FF00FF88</color>
+    <color name="primary_orange">#FFFF8800</color>
+    <color name="primary_red">#FFFF2244</color>
+    <color name="primary_yellow">#FFFFDD00</color>
+    <color name="primary_purple">#FFAA00FF</color>
+    <color name="primary_white">#FFFFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_ok">#FF00FF88</color>
+    <color name="status_warn">#FFFFDD00</color>
+    <color name="status_error">#FFFF2244</color>
+    <color name="status_info">#FF00D4FF</color>
+
+    <!-- Neon Accents -->
+    <color name="neon_cyan">#FF00FFFF</color>
+    <color name="neon_green">#FF39FF14</color>
+    <color name="neon_orange">#FFFF5F1F</color>
+    <color name="neon_red">#FFFF073A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B8</color>
+    <color name="text_disabled">#FF606068</color>
+
+    <!-- Grid/Overlay -->
+    <color name="grid_lines">#3314141A</color>
+    <color name="crosshair">#AA00D4FF</color>
+    <color name="hud_overlay">#CC000000</color>
+</resources>
